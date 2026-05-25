@@ -1,0 +1,14 @@
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\bin\Debug\net9.0\FinFlow.Console.exe
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\bin\Debug\net9.0\FinFlow.Console.deps.json
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\bin\Debug\net9.0\FinFlow.Console.runtimeconfig.json
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\bin\Debug\net9.0\FinFlow.Console.dll
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\bin\Debug\net9.0\FinFlow.Console.pdb
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\obj\Debug\net9.0\FinFlow.Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\obj\Debug\net9.0\FinFlow.Console.AssemblyInfoInputs.cache
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\obj\Debug\net9.0\FinFlow.Console.AssemblyInfo.cs
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\obj\Debug\net9.0\FinFlow.Console.csproj.CoreCompileInputs.cache
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\obj\Debug\net9.0\FinFlow.Console.dll
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\obj\Debug\net9.0\refint\FinFlow.Console.dll
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\obj\Debug\net9.0\FinFlow.Console.pdb
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\obj\Debug\net9.0\FinFlow.Console.genruntimeconfig.cache
+C:\Users\vitoria.vaz\source\repos\finflow-api\FinFlow.Console\obj\Debug\net9.0\ref\FinFlow.Console.dll
